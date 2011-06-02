@@ -1,1 +1,4 @@
-===Hotglue system design is based on few basic principals:===
+===Hotglue design is based on few basic principals:===
+
+  - sdfsdf
+  - sdfsdfsdf
