@@ -1,7 +1,7 @@
-==Hotglue design is based on few basic principals:==
+==Hotglue design is based on a few basic principals:==
 === User Interface ===
 
-# In editing mode pages are rendered identical to viewing mode.
+# In editing mode pages are rendered identically to viewing mode.
 # No menus or other parts of UI shall be visible without user's request.
 # Any newly created HOTGLUE page is always blank.
 # No menu or interface shall interfere with page elements or change their position.
