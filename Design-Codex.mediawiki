@@ -1,4 +1,4 @@
 ===Hotglue design is based on few basic principals:===
 
-  - sdfsdf
-  - sdfsdfsdf
+  * sdfsdf
+  * sdfsdfsdf
