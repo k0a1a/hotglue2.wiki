@@ -1,0 +1,1 @@
+Welcome to the hotglue2 wiki!
