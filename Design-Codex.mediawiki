@@ -1,4 +1,7 @@
-===Hotglue design is based on few basic principals:===
-
-  * sdfsdf
-  * sdfsdfsdf
+==Hotglue design is based on few basic principals:==
+=== System ===
+# Must be easy to install
+# Shall not require a database
+# Uploaded content must be easily portable
+# Generated HTML and CSS code must be fully compliant to the standards
+# No proprietary formats or software shall be used (e.g. no Flash)
