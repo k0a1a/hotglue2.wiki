@@ -1,5 +1,6 @@
 ==Hotglue design is based on few basic principals:==
 === System ===
+
 # Must be easy to install
 # Shall not require a database
 # Uploaded content must be easily portable
