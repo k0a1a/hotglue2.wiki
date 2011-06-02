@@ -1,1 +1,4 @@
-Welcome to the hotglue2 wiki!
+Welcome to the HOTGLUE wiki!
+We are currently working on adding more pages!
+Check out:
+[[Design Codex]]
