@@ -6,8 +6,7 @@
 # Any newly created HOTGLUE page is always blank.
 # No menu or interface shall interfere with page elements or change their position.
 
-<img src="http://hotglue.moddr.net/wiki/lib/exe/fetch.php?cache=&media=text-menu.png" />
-<hr>
+<img src="http://hotglue.moddr.net/wiki/lib/exe/fetch.php?cache=&media=text-menu.png">
 
 === System ===
 
