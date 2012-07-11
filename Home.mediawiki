@@ -5,7 +5,7 @@
 * /code (or /?code) mode was added. it allows to inject custom, user-defined code to the "head" and "body" sections of html code. it works on per-site and per-page basis (similar to /stylesheet mode found in previous versions).
 
 === Docs: ===
-* [[Features]]
+* [[https://github.com/hotglue/hotglue2/blob/master/doc/FEATURES Features]]
 * [[Design Codex]]
 * [https://github.com/hotglue/hotglue2/blob/master/README README]
 * [https://github.com/hotglue/hotglue2/blob/master/INSTALL Installation]
