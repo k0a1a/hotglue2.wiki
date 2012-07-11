@@ -8,6 +8,9 @@
 === Far future ===
 * Video transcoding
 * More embedding options - Soundcloud, Twitter, Facebook
+* Estimate default/favorite colors by looking at what user uses the most.
+* Same for font/size?
+* Upload favicon
 * Editing of element's markup/code. User can add to/edit generated code. Will need some work in resolving conflicts
 * Upload fonts
 
