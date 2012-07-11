@@ -3,7 +3,6 @@
 * a threshold for dragging was added to all draggable objects. now object starts to move only if dragged by 10 pixels or more. this helps to avoid unintentional changes to layout. to have find-grained move control you can also use keyboard arrow keys.
 
 * /code (or /?code) mode was added. it allows to inject custom, user-defined code to the "head" and "body" sections of html code. it works on per-site and per-page basis (similar to /stylesheet mode found in previous versions).
-<br/>
 
 === Docs ===
 * [[Features]]
