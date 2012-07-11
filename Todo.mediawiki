@@ -3,14 +3,14 @@
 * Fix page deleting bug when files in ./shared get stuck once they are referenced in snapshot.
 * CSS Transformations
 * Give object custom names
-
+* Uploading favicon.ico sets a favicon ;)
 
 === Far future ===
 * Video transcoding
+* Better handling of uploads
 * More embedding options - Soundcloud, Twitter, Facebook
 * Estimate default/favorite colors by looking at what user uses the most.
 * Same for font/size?
-* Upload favicon
 * Editing of element's markup/code. User can add to/edit generated code. Will need some work in resolving conflicts
 * Upload fonts
 
