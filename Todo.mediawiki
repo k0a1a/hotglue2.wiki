@@ -3,6 +3,7 @@
 * Fix page deleting bug when files in ./shared get stuck once they are referenced in snapshot.
 * CSS Transformations
 * Give object custom names
+* Add custom css class to obects
 * Uploading favicon.ico sets a favicon ;)
 * Redesign icons
 
