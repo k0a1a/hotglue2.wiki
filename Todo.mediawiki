@@ -4,6 +4,7 @@
 * CSS Transformations
 * Give object custom names
 * Uploading favicon.ico sets a favicon ;)
+* Redesign icons
 
 === Far future ===
 * Video transcoding
