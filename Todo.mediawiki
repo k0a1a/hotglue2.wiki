@@ -1,6 +1,7 @@
 === Near future ===
-* Copy pages
-* Fix page deleting bug when files in ./shared get stuck once they are referenced in snapshot.
+<strike>* Copy pages</strike>
+<strike>* Fix page deleting bug when files in ./shared get stuck once they are referenced in snapshot.</strike>
+* Fix cloning feature (create actual copies, not links)
 * CSS Transformations
 * Give object custom names
 * Add custom css class to obects
