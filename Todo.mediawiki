@@ -1,8 +1,9 @@
 === Near future ===
 * <strike>Copy pages</strike>
+* <strike>Object lock</strike>
 * <strike>Fix page deleting bug when files in ./shared get stuck once they are referenced in snapshot.</strike>
 * Fix cloning feature (create actual copies, not links)
-* CSS Transformations
+* CSS Transformations: <strike>Flip</strike>, Rotate
 * Give object custom names
 * Add custom css class to obects
 * Uploading favicon.ico sets a favicon ;)
