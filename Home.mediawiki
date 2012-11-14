@@ -4,6 +4,8 @@
 
 * /code (or /?code) mode was added. it allows to inject custom, user-defined code to the "head" and "body" sections of html code. it works on per-site and per-page basis (similar to /stylesheet mode found in previous versions).
 
+* object now can be locked using 'lock' icon. TODO: add keyboard lock toggle
+
 === Docs: ===
 * [https://github.com/hotglue/hotglue2/blob/master/doc/FEATURES Features]
 * [[Design Codex]]
