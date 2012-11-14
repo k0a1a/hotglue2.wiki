@@ -4,10 +4,10 @@
 * <strike>Fix page deleting bug when files in ./shared get stuck once they are referenced in snapshot.</strike>
 * Fix cloning feature (create actual copies, not links)
 * CSS Transformations: <strike>Flip</strike>, Rotate
-* Give object custom names
-* Add custom css class to obects
+* Give object custom ids (to be used in user's JS)
+* Add custom css class to objects
 * Uploading favicon.ico sets a favicon ;)
-* Redesign icons
+* Redesign menu icons
 
 === Far future ===
 * Video transcoding
