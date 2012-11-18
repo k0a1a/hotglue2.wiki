@@ -8,6 +8,12 @@
 * Add custom css class to objects
 * Uploading favicon.ico sets a favicon ;)
 * Redesign menu icons
+* Add target selector for links (automatically choose _parent for internal and _blank for external)
+* Allow selected part of text be made a link (add class to it too)
+* Browser (IE) detection in editing mode
+* New uploader
+* Make cache URL aware
+* Object rotate (ccs3, 90deg steps LATER: free rotation) 
 
 === Far future ===
 * Video transcoding
