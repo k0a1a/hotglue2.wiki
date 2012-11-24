@@ -9,10 +9,11 @@
 * Uploading favicon.ico sets a favicon ;)
 * Redesign menu icons
 * Add target selector for links (automatically choose _parent for internal and _blank for external)
+* Replace absolute internal links with relative (http://xxx.hotglue.me/?my_perversions -> my_perversions)
 * Allow selected part of text be made a link (add class to it too)
 * Browser (IE) detection in editing mode
 * New uploader
-* Make cache URL aware
+* Make the cache to be URL aware
 * Object rotate (ccs3, 90deg steps LATER: free rotation) 
 * Better handling of embeds (soundcloud eg) so that it's easy to move them and select
 
