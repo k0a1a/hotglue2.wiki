@@ -16,6 +16,7 @@
 * Make the cache to be URL aware
 * Object rotate (ccs3, 90deg steps LATER: free rotation) 
 * Better handling of embeds (soundcloud eg) so that it's easy to move them and select
+* Integrate WebType fonts http://www.webtype.com/
 
 === Far future ===
 * Video transcoding
