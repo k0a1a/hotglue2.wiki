@@ -11,6 +11,6 @@
 * [[Design Codex]]
 * [https://github.com/hotglue/hotglue2/blob/master/README README]
 * [https://github.com/hotglue/hotglue2/blob/master/INSTALL Installation]
-* [[TODO]]
+* [[TODO List]]
 
 We are currently working on adding more pages!<br />  
