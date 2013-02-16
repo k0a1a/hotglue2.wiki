@@ -3,10 +3,11 @@
 * <strike>Object lock</strike>
 * <strike>Fix page deleting bug when files in ./shared get stuck once they are referenced in snapshot.</strike>
 * Fix cloning feature (create actual copies, not links)
-* CSS Transformations: <strike>Flip</strike>, Rotate
+* CSS Transformations: <strike>Flip</strike> *fix it!*, Rotate
 * Give object custom ids (to be used in user's JS)
 * Add custom css class to objects
 * Uploading favicon.ico sets a favicon ;)
+* Store module (each page gets a store resource that can be written to/read from)
 * Redesign menu icons
 * Add target selector for links (automatically choose _parent for internal and _blank for external)
 * Replace absolute internal links with relative (http://xxx.hotglue.me/?my_perversions -> my_perversions)
