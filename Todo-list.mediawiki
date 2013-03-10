@@ -30,7 +30,7 @@
 * Object nesting, absolute/relative positioning
 * Upload fonts
 
-=== SuperGlue UI (a superiour HOTGLUE, very far future) ===
+=== 5 light years from now ===
 * video upload, server side conversion (make 3 separate video files for all browsers?! brr, if uploaded flv it is player with flash-player?)
 * html canvas integration (user can draw elements in-place; they become page objects; svg objects probably)
 * svg objects and specific svg transformations
