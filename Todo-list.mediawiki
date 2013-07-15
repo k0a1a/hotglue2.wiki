@@ -7,7 +7,6 @@
 * Give object custom ids (to be used in user's JS)
 * Add custom css class to objects
 * Uploading favicon.ico sets a favicon ;)
-* Store module (each page gets a store resource that can be written to/read from)
 * Redesign menu icons
 * Add target selector for links (automatically choose _parent for internal and _blank for external)
 * Replace absolute internal links with relative (http://xxx.hotglue.me/?my_perversions -> my_perversions)
@@ -29,6 +28,7 @@
 * Editing of element's markup/code. User can add to/edit generated code. Will need some work in resolving conflicts
 * Object nesting, absolute/relative positioning
 * Upload fonts
+* Store module (each page gets a store resource that can be written to/read from)
 
 === 5 light years from now ===
 * video upload, server side conversion (make 3 separate video files for all browsers?! brr, if uploaded flv it is player with flash-player?)
