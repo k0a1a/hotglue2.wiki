@@ -6,7 +6,7 @@
 # Any newly created HOTGLUE page is always blank.
 # No menu or interface shall interfere with page elements or change their position.
 
-[https://raw.githubusercontent.com/hotglue/hotglue-misc/master/visuals/hotglue-menu-early-sq.jpg]
+[[https://raw.githubusercontent.com/hotglue/hotglue-misc/master/visuals/hotglue-menu-early-sq.jpg]]
 
 === System ===
 
