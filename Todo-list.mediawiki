@@ -17,7 +17,7 @@
 * Object rotate (ccs3, 90deg steps LATER: free rotation) 
 * Better handling of embeds (soundcloud eg) so that it's easy to move them and select
 * Integrate WebType fonts http://www.webtype.com/
-* When uploaded image is automatically resized make the resized version link to full-res image (add owm class to it so that user can blot on a JS script?)
+* When uploaded image is automatically resized make the resized version link to full-res image (add owm class to it so that user can bolt on a JS script?)
 
 === Far future ===
 * Video transcoding (server side)
