@@ -31,6 +31,8 @@
 * Store module (each page gets a store resource that can be written to/read from)
 
 === 5 light years from now ===
+* private lock
+* collaborative editing (owner generates access tokens?)
 * video upload, server side conversion (make 3 separate video files for all browsers?! brr, if uploaded flv it is player with flash-player?)
 * html canvas integration (user can draw elements in-place; they become page objects; svg objects probably)
 * svg objects and specific svg transformations
